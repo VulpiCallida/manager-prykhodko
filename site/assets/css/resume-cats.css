@@ -1,5 +1,5 @@
-.resume-link, .resume-button { position: relative; }
-.resume-link::before, .resume-button::before {
+.resume-link { position: relative; }
+.resume-link::before {
   content: "";
   position: absolute;
   pointer-events: none;
@@ -22,20 +22,12 @@
   top: calc(50% - 12px);
   background-image: url("../images/cats/valencia1.webp");
 }
-.hero .contact-links { padding-top: 46px; align-items: end; }
-.resume-button::before, .footer-actions .resume-link::before {
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: calc(100% - 4px);
-  aspect-ratio: 4 / 3;
-}
-.resume-button::before {
-  width: 70px;
-  background-image: url("../images/cats/musia4.webp");
-}
 .footer-actions { padding-top: 52px; }
 .footer-actions .resume-link::before {
   width: 80px;
+  aspect-ratio: 4 / 3;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: calc(100% - 12px);
   background-image: url("../images/cats/valencia_musia3.webp");
 }
@@ -44,6 +36,4 @@
   .header .identity { min-width: 0; white-space: normal; line-height: 1.15; }
   .header-actions { gap: 8px; }
   .header-actions .resume-link { --paw-size: 32px; }
-  .hero .contact-links { padding-top: 0; row-gap: 45px; }
-  .resume-button::before { width: 56px; }
 }
