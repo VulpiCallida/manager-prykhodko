@@ -1,0 +1,49 @@
+.resume-link, .resume-button { position: relative; }
+.resume-link::before, .resume-button::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  background: center / contain no-repeat;
+}
+.header-actions .resume-link, .footer-actions .resume-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+.header-actions .resume-link {
+  --paw-size: clamp(36px, 4vw, 56px);
+  margin-inline-start: var(--paw-size);
+}
+.header-actions .resume-link::before {
+  width: var(--paw-size);
+  aspect-ratio: 1;
+  right: calc(100% - 2px);
+  top: calc(50% - 12px);
+  background-image: url("../images/cats/valencia1.webp");
+}
+.hero .contact-links { padding-top: 46px; align-items: end; }
+.resume-button::before, .footer-actions .resume-link::before {
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(100% - 4px);
+  aspect-ratio: 4 / 3;
+}
+.resume-button::before {
+  width: 70px;
+  background-image: url("../images/cats/musia4.webp");
+}
+.footer-actions { padding-top: 52px; }
+.footer-actions .resume-link::before {
+  width: 80px;
+  bottom: calc(100% - 12px);
+  background-image: url("../images/cats/valencia_musia3.webp");
+}
+@media (max-width: 600px) {
+  .header .header-inner { gap: 6px; padding-inline: 12px; }
+  .header .identity { min-width: 0; white-space: normal; line-height: 1.15; }
+  .header-actions { gap: 8px; }
+  .header-actions .resume-link { --paw-size: 32px; }
+  .hero .contact-links { padding-top: 0; row-gap: 45px; }
+  .resume-button::before { width: 56px; }
+}
